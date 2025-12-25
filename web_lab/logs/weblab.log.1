@@ -1,0 +1,129 @@
+2025-12-18 14:41:17,763 ERROR: Exception on /user/Oyku [GET] [in C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\app.py:875]
+Traceback (most recent call last):
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask_login\utils.py", line 290, in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\karag\OneDrive\Masaüstü\oykuk\web_lab\app\routes.py", line 87, in user
+    return render_template('user.html', user=user, posts=posts, form=form)
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\templating.py", line 150, in render_template
+    return _render(app, template, context)
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\templating.py", line 131, in _render
+    rv = template.render(context)
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Users\karag\OneDrive\Masaüstü\oykuk\web_lab\app\templates\user.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "C:\Users\karag\OneDrive\Masaüstü\oykuk\web_lab\app\templates\base.html", line 35, in top-level template code
+    {% block content %}{% endblock %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\karag\OneDrive\Masaüstü\oykuk\web_lab\app\templates\user.html", line 12, in block 'content'
+    <a href="{{ url_for('followers', username=user.username) }}">
+    ^^^^^
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+        endpoint,
+    ...<3 lines>...
+        force_external=_external,
+    )
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\werkzeug\routing\map.py", line 924, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'followers' with values ['username']. Did you mean 'follow' instead?
+2025-12-18 14:43:14,848 INFO: Web Programlama Lab startup [in C:\Users\karag\OneDrive\Masaüstü\oykuk\web_lab\app\__init__.py:42]
+2025-12-18 14:43:18,254 ERROR: Exception on /user/Oyku [GET] [in C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\app.py:875]
+Traceback (most recent call last):
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask_login\utils.py", line 290, in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\karag\OneDrive\Masaüstü\oykuk\web_lab\app\routes.py", line 87, in user
+    return render_template('user.html', user=user, posts=posts, form=form)
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\templating.py", line 150, in render_template
+    return _render(app, template, context)
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\templating.py", line 131, in _render
+    rv = template.render(context)
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Users\karag\OneDrive\Masaüstü\oykuk\web_lab\app\templates\user.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "C:\Users\karag\OneDrive\Masaüstü\oykuk\web_lab\app\templates\base.html", line 35, in top-level template code
+    {% block content %}{% endblock %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\karag\OneDrive\Masaüstü\oykuk\web_lab\app\templates\user.html", line 13, in block 'content'
+    <a href="{{ url_for('followers', username=user.username) }}">
+    ^^^^^
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+        endpoint,
+    ...<3 lines>...
+        force_external=_external,
+    )
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\werkzeug\routing\map.py", line 924, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'followers' with values ['username']. Did you mean 'follow' instead?
+2025-12-18 14:48:08,156 INFO: Web Programlama Lab startup [in C:\Users\karag\OneDrive\Masaüstü\oykuk\web_lab\app\__init__.py:42]
+2025-12-18 14:49:17,306 INFO: Web Programlama Lab startup [in C:\Users\karag\OneDrive\Masaüstü\oykuk\web_lab\app\__init__.py:42]
+2025-12-18 14:49:29,073 ERROR: Exception on /user/Oyku/followers [GET] [in C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\app.py:875]
+Traceback (most recent call last):
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask_login\utils.py", line 290, in decorated_view
+    return current_app.ensure_sync(func)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\karag\OneDrive\Masaüstü\oykuk\web_lab\app\routes.py", line 162, in followers
+    return render_template('followers_list.html', title='Followers',
+                           user=user, people=followers_list, type='Followers')
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\templating.py", line 149, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\templating.py", line 65, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\karag\OneDrive\Masaüstü\lab\Lib\site-packages\flask\templating.py", line 99, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: followers_list.html

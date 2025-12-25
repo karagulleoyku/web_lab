@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h1>{{ type }} of {{ user.username }}</h1>
+    <table>
+        {% for person in people %}
+        <tr valign="top">
+            <td><img src="{{ person.avatar(32) }}"></td>
+            <td>
+                <a href="{{ url_for('user', username=person.username) }}">
+                    {{ person.username }}
+                </a>
+                <br>
+                {{ person.about_me or "" }}
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+    <p><a href="{{ url_for('user', username=user.username) }}">Back to Profile</a></p>
+{% endblock %}
